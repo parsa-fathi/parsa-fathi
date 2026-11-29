@@ -1,22 +1,39 @@
-<h1 align="center">Hello, my name is Parsa </h1>
-<h3 align="center">Mechanical engineer | Data scientist</h3>
+# Parsa Fathi
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=parsa-fathi&label=Profile%20views&color=0e75b6&style=flat" alt="parsa-fathi" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=parsa-fathi" alt="parsa-fathi" /></a> </p>
-
-- 📫 How to reach me **fathi.parsa@outlook.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/parsa-fathi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="parsa-fathi" height="30" width="40" /></a>
+<p align="center">
+  <strong>M.Sc. Student in Computer Engineering | Computer Architecture</strong><br>
+  Amirkabir University of Technology
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://linkedin.com/in/parsa-fathi">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:fathi.parsa@outlook.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/parsa-fathi">GitHub</a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=parsa-fathi&show_icons=true&locale=en&layout=compact" alt="parsa-fathi" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=parsa-fathi&show_icons=true&locale=en" alt="parsa-fathi" /></p>
+## About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=parsa-fathi&" alt="parsa-fathi" /></p>
+I hold a Bachelor's degree in Mechanical Engineering and am currently pursuing an M.Sc. in Computer Engineering, specializing in Computer Architecture, at **Amirkabir University of Technology**.
+
+My academic interests lie at the intersection of computer architecture, dependable computing, and intelligent systems. I am particularly interested in applying computational methods to solve engineering and system-level problems.
+
+## Research Interests
+
+- Computer Architecture and Fault-Tolerant Systems
+- Embedded Systems and Hardware–Software Integration
+- Internet of Things (IoT)
+- Applied Machine Learning for Engineering Systems
+
+## Selected Project
+
+- **[AUT Internet Session Manager](https://github.com/parsa-fathi/aut-internet-session-manager)** — A Python utility for automated authentication and scheduled session management for the university internet portal.
+
+---
+
+<p align="center">
+  <sub>Interested in research, engineering, and building practical systems.</sub>
+</p>
